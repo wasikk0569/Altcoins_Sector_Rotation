@@ -1,4 +1,9 @@
-# VECTOR — Crypto Market Intelligence
+# VECTOR — Alt Coins Behavioral Cluster Analysis
+
+<img width="1870" height="872" alt="Screenshot 2026-12-08 061854" src="https://github.com/user-attachments/assets/8fce0ab0-5e4e-4cb2-94b1-462fea09ef27" />
+<img width="1871" height="835" alt="Screenshot 2026-12-08 062328" src="https://github.com/user-attachments/assets/4d7e9e90-b18f-4716-ab4c-38891fd44d0d" />
+<img width="1880" height="837" alt="Screenshot 2026-12-08 062355" src="https://github.com/user-attachments/assets/94e334f8-8194-41b2-8536-6091d8cbe7c5" />
+
 
 VECTOR is a personal quantitative research project for exploring how the cryptocurrency market behaves, how groups of assets move together, and how market leadership changes over time.
 
